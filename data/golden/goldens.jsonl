@@ -1,0 +1,10 @@
+{"question":"How long does standard shipping take?","ground_truth":"Standard shipping usually takes 3–5 business days after dispatch. It is not guaranteed.","reference":"shipping.md"}
+{"question":"What is the return window?","ground_truth":"Customers may request a return within 30 calendar days after delivery.","reference":"returns.md"}
+{"question":"Can I return an unused item?","ground_truth":"Yes, within 30 calendar days after delivery, if unused and in original packaging.","reference":"returns.md"}
+{"question":"Are final-sale items returnable?","ground_truth":"No. Final-sale items are not eligible for return.","reference":"returns.md"}
+{"question":"Where does my refund go?","ground_truth":"Approved refunds are returned to the original payment method.","reference":"returns.md"}
+{"question":"Is refund approval automatic?","ground_truth":"No. An authorized human reviewer must approve a refund before it is issued.","reference":"returns.md"}
+{"question":"Can I cancel after dispatch?","ground_truth":"No. Once dispatched, the customer must follow the returns process after delivery.","reference":"cancellations.md"}
+{"question":"When can I cancel an order?","ground_truth":"Only before the order enters dispatched status.","reference":"cancellations.md"}
+{"question":"Are delivery dates guaranteed?","ground_truth":"No. Estimates are not guarantees and can be affected by delays.","reference":"shipping.md"}
+{"question":"What is the exact refund settlement time?","ground_truth":"The policy does not promise an exact settlement date; it depends on the payment provider.","reference":"returns.md"}

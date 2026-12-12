@@ -1,0 +1,29 @@
+{
+  "ORD-1001": {
+    "customer_id": "CUST-1001",
+    "status": "In transit",
+    "items": [
+      "Wireless headphones"
+    ],
+    "eligible_refund": 49.99,
+    "refunded": false
+  },
+  "ORD-1002": {
+    "customer_id": "CUST-1002",
+    "status": "Delivered",
+    "items": [
+      "Coffee grinder"
+    ],
+    "eligible_refund": 89.0,
+    "refunded": false
+  },
+  "ORD-1003": {
+    "customer_id": "CUST-1001",
+    "status": "Delivered",
+    "items": [
+      "Desk lamp"
+    ],
+    "eligible_refund": 0,
+    "refunded": false
+  }
+}
