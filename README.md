@@ -7,9 +7,9 @@ A portfolio project demonstrating a guardrailed e-commerce support agent: policy
 - **Policy RAG:** hybrid BM25 + Chroma retrieval over Markdown policy files. Answers are restricted to retrieved policy context; offline mode returns source excerpts rather than inventing a synthesis.
 - **MCP boundary:** order lookup and refund execution live on a separate MCP server. The MCP server enforces customer ownership and validates refund amount and duplicate refunds.
 - **Human-in-the-loop:** the refund node pauses using a LangGraph interrupt before the refund MCP tool is called.
-- **Customer memory:** LangMem tools use a namespace containing the customer ID. The included InMemoryStore is for development only.
-- **Safety rails:** input checks run before graph invocation and output checks run before the reply is returned. Optional NeMo Guardrails configuration is included.
-- **Evaluation & observability:** ten goldens and a RAGAS evaluation script; LangSmith can be enabled with environment variables.
+- **Customer memory:** LangMem tools use a namespace containing the customer ID. 
+- **Safety rails:** input checks run before graph invocation and output checks run before the reply is returned. NeMo Guardrails configuration is included.
+- **Evaluation & observability:** ten goldens and a RAGAS evaluation script; LangSmith enabled with environment variables.
 
 ## Quick start (local)
 
@@ -110,10 +110,7 @@ tests/                    # unit tests
 
 - [ ] Authenticate users and derive customer ID from verified identity; remove client-controlled customer IDs.
 - [ ] Put reviewer approval behind role-based access control, audit identity, and CSRF protection.
-- [ ] Use PostgreSQL for orders, approvals, checkpoints and LangGraph store; use transactions/idempotency keys for refunds.
-- [ ] Replace `InMemoryStore` with a persistent LangGraph store; keep customer namespaces tenant-scoped.
 - [ ] Add MCP authentication, network policies, TLS, tool timeouts and schema validation.
-- [ ] Configure real NeMo input/output flows and fail closed when required safety services are unavailable.
 - [ ] Add rate limits, PII redaction, retention policies, secret management and structured audit logs.
 - [ ] Add reranking, retrieval thresholds, policy versioning and citation validation.
 - [ ] Add integration tests for restart/resume, cross-customer access, duplicate refund attempts and MCP outages.
